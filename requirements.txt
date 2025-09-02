@@ -1,0 +1,9 @@
+Pandas 
+numpy
+matplotlib  
+seaborne    
+plotly
+scipy
+statsmodels
+jupyter
+nbformat
